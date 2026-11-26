@@ -1,0 +1,9 @@
+# Imported from captures: holds user codes and the PC password
+panel-state.json
+*.pcap
+*.pcapng
+mg6250-serial
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/

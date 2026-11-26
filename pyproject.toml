@@ -1,0 +1,24 @@
+[project]
+name = "mg6250-emulator"
+version = "0.1.0"
+description = "Emulates a Paradox MG6250 panel on a virtual serial port, for BabyWare and PAI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["cryptography>=42"]
+
+[project.scripts]
+mg6250-emulator = "mg6250_emulator.cli:main"
+mg6250-emulator-import = "mg6250_emulator.importer:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mg6250_emulator"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
